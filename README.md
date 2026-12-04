@@ -13,4 +13,4 @@ The repository includes the following dataset:
 
 data/data_agegroups.csv: Data used for the analyses presented in the paper "Similar brain maintenance in mono- and bilinguals within subregions of the hippocampal formation: a longitudinal study" in aggregated form.
 
-For detailed information on variable definitions, abbreviations, and measurement units, please refer to the Data Dictionary.
+For detailed information on variable definitions, abbreviations, and measurement units, please refer to the [Data Dictionary](DATA_DICTIONARY.md).
