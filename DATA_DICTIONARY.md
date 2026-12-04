@@ -31,7 +31,7 @@ The following terms and abbreviations are used to define variables:
 | mean | Mean value for the respective variable within the respective group |
 | SD| Standard deviation for the respective variable within the respective group |
 | sq | Squared values were calculated for each individual prior to aggregation; group mean and SD were subsequently computed from these values |
-| Education | Values obtained using the International Standard Classification of Education (UNESCO, 1997), ranging between 1 (early childhood education) and 10 (doctoral or equivalent level) |
+| Education | Values obtained using the International Standard Classification of Education (UNESCO, 1997), ranging between 0 (early childhood education) and 10 (doctoral or equivalent level) |
 | Time_interval | Time interval between t1 and t2 in years |
 | ICV | Intracranial volume in mm³ |
 | HF | Hippocampal formation; volume in mm³ |
