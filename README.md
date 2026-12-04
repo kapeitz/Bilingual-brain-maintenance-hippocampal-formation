@@ -1,6 +1,6 @@
 ## Data Repository
 
-This repository contains the data analyzed in the paper "Similar brain maintenance in mono- and bilinguals within subregions of the hippocampal formation: a longitudinal study" in an aggregated form. Aggregation was performed according to participants' age and language group status at the first out of two time points covered by the study, resulting in separate age-based groups for mono- and bilinguals. 
+This repository contains the data analyzed in the paper "Similar brain maintenance in mono- and bilinguals within subregions of the hippocampal formation: a longitudinal study" (Peitz et al.; under review) in an aggregated form. Aggregation was performed according to participants' age and language group status at the first out of two time points covered by the study, resulting in separate age-based groups for mono- and bilinguals. 
 
 ### Data Availability
 
