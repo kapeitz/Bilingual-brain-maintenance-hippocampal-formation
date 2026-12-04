@@ -4,7 +4,7 @@ This repository contains the data analyzed in the paper "Similar brain maintenan
 
 ### Data Availability
 
-The present study used data from the 1000BRAINS study, a population-based cohort (Caspers et al. 2014). The 1000BRAINS data are available under restricted access due to ethical and data protection regulations. Qualified researchers interested in the individual-level data may apply for access to the 1000BRAINS study organizers for scientific purposes through the study’s data access procedures (https://www.fz-juelich.de/en/inm/inm-1/expertise/data-tools-resources/1000brains).
+The present study used data from the 1000BRAINS study, a population-based cohort ([Caspers et al., 2014](https://doi.org/10.3389/fnagi.2014.00149)). The 1000BRAINS data are available under restricted access due to ethical and data protection regulations. Qualified researchers interested in the individual-level data may apply for access to the 1000BRAINS study organizers for scientific purposes through the study’s data access procedures (https://www.fz-juelich.de/en/inm/inm-1/expertise/data-tools-resources/1000brains).
 
 
 ### Dataset Description
