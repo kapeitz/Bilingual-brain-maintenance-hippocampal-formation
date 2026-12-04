@@ -4,7 +4,7 @@ This document provides definitions and explanations of the variables included in
 
 ### 1. Definition of Language Groups
 
-Participants’ language abilities were evaluated using the Language Experience and Proficiency Questionnaire (Marian et al., 2007) completed at the first time point of the present study. Language groups were defined as follows:
+Participants’ language abilities were evaluated using the Language Experience and Proficiency Questionnaire ([Marian et al., 2007](https://doi.org/10.1044/1092-4388(2007/067))) completed at the first time point of the present study. Language groups were defined as follows:
 
 | Language group | Definition |
 |---|---|
@@ -31,7 +31,7 @@ The following terms and abbreviations are used to define variables:
 | mean | Mean value for the respective variable within the respective group |
 | SD| Standard deviation for the respective variable within the respective group |
 | sq | Squared values were calculated for each individual prior to aggregation; group mean and SD were subsequently computed from these values |
-| Education | Values obtained using the International Standard Classification of Education (UNESCO, 1997), ranging between 0 (early childhood education) and 10 (doctoral or equivalent level) |
+| Education | Values obtained using the International Standard Classification of Education ([UNESCO, 1997](https://unesdoc.unesco.org/ark:/48223/pf0000111387)), ranging between 0 (early childhood education) and 10 (doctoral or equivalent level) |
 | Time_interval | Time interval between t1 and t2 in years |
 | ICV | Intracranial volume in mm³ |
 | HF | Hippocampal formation; volume in mm³ |
